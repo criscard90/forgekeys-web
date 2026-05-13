@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ForgeKeys | Portachiavi Artigianali Stampati in 3D</title>
+    <meta name="description" content="Portachiavi geek personalizzati e artigianali, realizzati con stampa 3D di alta qualità. Design originali e tech.">
+    
+    <style>
+        /* DESIGN CONSIGLIATO: Minimal, scuro/antracite, look tech  */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #1a1a1a; /* Antracite */
+            color: #e0e0e0;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 4rem 1rem;
+            background: linear-gradient(145deg, #222, #111);
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+            color: #00ffcc; /* Accento tech */
+            text-transform: uppercase;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        /* Griglia Prodotti: Pochi modelli forti [cite: 1, 4] */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 2rem;
+        }
+
+        .product-card {
+            background: #252525;
+            border: 1px solid #333;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 250px;
+            background-color: #333; /* Placeholder per foto con luce buona  */
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 20px;
+        }
+
+        .product-info h3 {
+            margin: 0 0 10px 0;
+            color: #00ffcc;
+        }
+
+        .price {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        /* Pulsante CTA: Ordini via Instagram/DM  */
+        .cta-button {
+            display: inline-block;
+            background: #00ffcc;
+            color: #1a1a1a;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem;
+            border-top: 1px solid #333;
+            margin-top: 4rem;
+        }
+
+        .contact-links a {
+            color: #00ffcc;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">ForgeKeys</div> <p>Portachiavi Geek Personalizzati | Stampati in 3D</p>
+    </header>
+
+    <div class="container">
+        
+        <section style="text-align: center; margin-bottom: 4rem;">
+            <h2>Artigianato Digitale</h2>
+            <p>Esplora la nostra collezione di portachiavi realizzati con precisione millimetrica. 
+               Ogni pezzo è stampato su richiesta per ridurre gli sprechi e garantirti la massima personalizzazione. </p>
+        </section>
+
+        <div class="product-grid">
+            
+            <article class="product-card">
+                <img src="img/portachiavi-retro-gaming.jpg" alt="Portachiavi Retro Gaming" class="product-image">
+                <div class="product-info">
+                    <h3>Retro Gamer Hook</h3>
+                    <p>Ispirato alle console classiche. Realizzato in PLA ad alta resistenza. [cite: 2]</p>
+                    <p class="price">€ 8,50</p>
+                    <a href="https://instagram.com/tuoprofilo" class="cta-button">Ordina su Instagram</a>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="img/portachiavi-minimal-tech.jpg" alt="Portachiavi Minimal Tech" class="product-image">
+                <div class="product-info">
+                    <h3>Minimalist Layer</h3>
+                    <p>Design geometrico con layer a vista per un look industriale tech. [cite: 1, 2]</p>
+                    <p class="price">€ 6,00</p>
+                    <a href="https://instagram.com/tuoprofilo" class="cta-button">Ordina su Instagram</a>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="img/portachiavi-custom-name.jpg" alt="Portachiavi Personalizzato Nome" class="product-image">
+                <div class="product-info">
+                    <h3>Custom ID</h3>
+                    <p>Personalizzalo con il tuo nome o tag. Stampato solo dopo il pagamento. [cite: 1, 2]</p>
+                    <p class="price">€ 10,00</p>
+                    <a href="https://instagram.com/tuoprofilo" class="cta-button">Ordina su Instagram</a>
+                </div>
+            </article>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>Contattami per design personalizzati:</p>
+        <div class="contact-links">
+            <a href="#">Instagram</a> | 
+            <a href="mailto:info@example.com">Email</a> | 
+            <a href="#">Telegram</a>
+        </div>
+        <p style="font-size: 0.8rem; margin-top: 20px; color: #666;">
+            &copy; 2024 ForgeKeys - Design Originali 
+        </p>
+    </footer>
+
+</body>
+</html>
